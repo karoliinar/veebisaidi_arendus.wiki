@@ -12,3 +12,6 @@ Saatiline leht mille eesmärgiks on armatuuri sidumiskonksude müük.
 
 # Sotsiaalvõrgustiku voog
 ![sotsiaalvõrgustik](http://www.tlu.ee/~kroots/randomfolder/Screen%20Shot%202017-12-04%20at%2009.15.31.png)
+
+# Mobiilne 
+![mobiilne vaade](http://www.tlu.ee/~kroots/randomfolder/mobiilne.jpg)
