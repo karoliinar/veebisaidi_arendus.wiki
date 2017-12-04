@@ -4,4 +4,5 @@
 # Saidi sisu
 Saatiline leht mille eesmärgiks on armatuuri sidumiskonksude müük. 
 
-
+# Analüütika
+![Woopra](http://www.tlu.ee/~kroots/randomfolder/Woopra.png)
