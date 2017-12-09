@@ -15,3 +15,6 @@ Saatiline leht mille eesmärgiks on armatuuri sidumiskonksude müük.
 
 # Mobiilne 
 ![mobiilne vaade](http://www.tlu.ee/~kroots/randomfolder/mobiilne.jpg)
+
+# Post type 
+[Tagasiside](https://sidumiskonks.ee/tagasiside/)
