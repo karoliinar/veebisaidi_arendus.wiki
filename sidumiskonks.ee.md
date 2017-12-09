@@ -18,3 +18,6 @@ Saatiline leht mille eesmärgiks on armatuuri sidumiskonksude müük.
 
 # Post type 
 [Tagasiside](https://sidumiskonks.ee/tagasiside/)
+
+# 404
+![404](http://www.tlu.ee/~kroots/randomfolder/pexels-photo-146128.jpg)
