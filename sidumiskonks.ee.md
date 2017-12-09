@@ -21,3 +21,7 @@ Saatiline leht mille eesmärgiks on armatuuri sidumiskonksude müük.
 
 # 404
 ![404](http://www.tlu.ee/~kroots/randomfolder/pexels-photo-146128.jpg)
+
+# Kontaktivorm spämmitõrjeks
+[Kontaktivorm](https://sidumiskonks.ee/tagasiside/rtrth/)
+![vorm](http://www.tlu.ee/~kroots/randomfolder/vorm.png)
