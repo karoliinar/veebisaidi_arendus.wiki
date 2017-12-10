@@ -31,7 +31,6 @@ error-404.php
 
 # 10. Otsing 
 Intsallitud plugin: Add Search To Menu
-![Otsing](http://www.tlu.ee/~kroots/randomfolder/otsing.jpg)
 
 # 12. XML saidikaart 
 Installitud plugin: XML Sitemap Generator for WordPress 4.0.9
