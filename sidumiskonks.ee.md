@@ -3,6 +3,9 @@
 ![protokoll](http://www.tlu.ee/~kroots/randomfolder/protokoll.png)
 ![https](http://www.tlu.ee/~kroots/randomfolder/tellimine.png)
 
+Admin kataloogi kaitsmine käib veebimajutuses samuti paari klikiga. 
+![pwprotect](http://www.tlu.ee/~kroots/randomfolder/pwprotect.png)
+
 # 2. Saidi sisu
 sidumiskonks.ee on saatiline leht mille eesmärgiks on armatuuri sidumiskonksude müük. Leht ei ole epood, kuna tellimusi ei ole nii palju ning ostjateks ei ole enamasti tundmata isikud. Veebisait peab kuvama tutvustavat infot tootest, kasuliku mudeli tunnistust ning lihtsasti leitavaid kontaktandmeid. 
 ![sisu](http://www.tlu.ee/~kroots/randomfolder/sisu.png)
