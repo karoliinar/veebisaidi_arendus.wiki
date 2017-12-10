@@ -11,6 +11,7 @@ Installitud plugin: Custom Post Type UI
 
 # 5. Kontaktivorm spämmitõrjeks
 Installitud plugin: Free & Simple Contact Form Plugin - Pirateforms
+
 [Kontaktivorm](https://sidumiskonks.ee/tagasiside/rtrth/)
 ![vorm](http://www.tlu.ee/~kroots/randomfolder/vorm.png)
 
@@ -29,6 +30,8 @@ error-404.php
 ![404](http://www.tlu.ee/~kroots/randomfolder/pexels-photo-146128.jpg)
 
 # 10. Otsing 
+Intsallitud plugin: Add Search To Menu
+![Otsing](http://www.tlu.ee/~kroots/randomfolder/otsing.jpg)
 
 # 12. XML saidikaart 
 Installitud plugin: XML Sitemap Generator for WordPress 4.0.9
