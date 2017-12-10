@@ -24,11 +24,13 @@ Installitud plugin: Master Slider
 
 # 9. 404 
 error-404.php
+
 <div class="main_content content row content_squeeze">
     <div>
          <img src="http://www.tlu.ee/~kroots/randomfolder/pexels-photo-146128.jpg" alt="404" class="fit"/>
     </div>
 </div>
+
 ![404](http://www.tlu.ee/~kroots/randomfolder/pexels-photo-146128.jpg)
 
 # 10. Otsing 
