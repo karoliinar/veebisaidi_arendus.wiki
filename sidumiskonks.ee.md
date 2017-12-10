@@ -6,19 +6,29 @@ Saatiline leht mille eesmärgiks on armatuuri sidumiskonksude müük.
 ![sisu](http://www.tlu.ee/~kroots/randomfolder/sisu.png)
 
 # 3. Post type 
+Installitud plugin: Custom Post Type UI
 [Tagasiside](https://sidumiskonks.ee/tagasiside/)
 
 # 5. Kontaktivorm spämmitõrjeks
+Installitud plugin: Free & Simple Contact Form Plugin - Pirateforms
 [Kontaktivorm](https://sidumiskonks.ee/tagasiside/rtrth/)
 ![vorm](http://www.tlu.ee/~kroots/randomfolder/vorm.png)
 
 # 6. Analüütika
+Installitud plugin: Woopra
 ![Woopra](http://www.tlu.ee/~kroots/randomfolder/Woopra.png)
 
 # 8. Galerii ja näpuga _swipe_'imine
+Installitud plugin: Master Slider
 ![Galerii](http://www.tlu.ee/~kroots/randomfolder/galerii.png)
 
-# 9. 404
+# 9. 404 
+error-404.php
+<div class="main_content content row content_squeeze">
+    <div>
+         <img src="http://www.tlu.ee/~kroots/randomfolder/pexels-photo-146128.jpg" alt="404" class="fit"/>
+    </div>
+</div>
 ![404](http://www.tlu.ee/~kroots/randomfolder/pexels-photo-146128.jpg)
 
 # 10. Otsing 
