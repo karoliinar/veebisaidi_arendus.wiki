@@ -4,12 +4,11 @@
 ![https](http://www.tlu.ee/~kroots/randomfolder/tellimine.png)
 
 # 2. Saidi sisu
-Saatiline leht mille eesmärgiks on armatuuri sidumiskonksude müük. 
+sidumiskonks.ee on saatiline leht mille eesmärgiks on armatuuri sidumiskonksude müük. Leht ei ole epood, kuna tellimusi ei ole nii palju ning ostjateks ei ole enamasti tundmata isikud. Veebisait peab kuvama tutvustavat infot tootest, kasuliku mudeli tunnistust ning lihtsasti leitavaid kontaktandmeid. 
 ![sisu](http://www.tlu.ee/~kroots/randomfolder/sisu.png)
 
 # 3. Post type 
-Installitud plugin: Custom Post Type UI
-[Tagasiside](https://sidumiskonks.ee/tagasiside/)
+Installitud plugin: Custom Post Type UI. Lõin uue 'postituse tüübi' tagasiside jaoks. Leht on ligipääsetav [siit](https://sidumiskonks.ee/tagasiside/). Lehele ei ole nuppu ega ligipääsu õiges lehestikus, sest kliendi lehel seda vaja pole. Post type on loodud eksamitöö jaoks. 
 
 # 5. Kontaktivorm spämmitõrjeks
 Installitud plugin: Free & Simple Contact Form Plugin - Pirateforms
