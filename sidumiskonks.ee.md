@@ -9,11 +9,10 @@ sidumiskonks.ee on saatiline leht mille eesmärgiks on armatuuri sidumiskonksude
 
 # 3. Post type 
 Installitud plugin: Custom Post Type UI. Lõin uue 'postituse tüübi' tagasiside jaoks. Leht on ligipääsetav [siit](https://sidumiskonks.ee/tagasiside/). Lehele ei ole nuppu ega ligipääsu õiges lehestikus, sest kliendi lehel seda vaja pole. Post type on loodud eksamitöö jaoks. 
+![posttype](http://www.tlu.ee/~kroots/randomfolder/posttype.png)
 
 # 5. Kontaktivorm spämmitõrjeks
-Installitud plugin: Free & Simple Contact Form Plugin - Pirateforms
-
-[Kontaktivorm](https://sidumiskonks.ee/tagasiside/rtrth/)
+Installitud plugin: Free & Simple Contact Form Plugin - Pirateforms. [Kontaktivormi](https://sidumiskonks.ee/tagasiside/rtrth/) lisamiseks lehele tuleb lisada soovitud _post_'ile või _page_'ile lühikood [pirate_forms]. reCAPTCHA jaoks tuleb seadistada plugina _Fields Settings_'ite alt _spam trap_i lüngad.  
 ![vorm](http://www.tlu.ee/~kroots/randomfolder/vorm.png)
 
 # 6. Analüütika
