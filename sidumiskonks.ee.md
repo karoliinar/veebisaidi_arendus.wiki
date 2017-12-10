@@ -32,9 +32,13 @@ error-404.php
 # 10. Otsing 
 Intsallitud plugin: Add Search To Menu
 ![search](http://www.tlu.ee/~kroots/randomfolder/ootsing.jpg)
+
 # 12. XML saidikaart 
 Installitud plugin: XML Sitemap Generator for WordPress 4.0.9
 https://sidumiskonks.ee/sitemap.xml
+
+# 11. RSS
+![RSS](http://www.tlu.ee/~kroots/randomfolder/feed.png)
 
 # 13. Mobiilne 
 ![mobiilne vaade](http://www.tlu.ee/~kroots/randomfolder/mobiilne.jpg)
