@@ -43,13 +43,14 @@ https://sidumiskonks.ee/sitemap.xml
 # 13. Mobiilne 
 ![mobiilne vaade](http://www.tlu.ee/~kroots/randomfolder/mobiilne.jpg)
 
-# 15. Favicon
-![favicon](http://www.tlu.ee/~kroots/randomfolder/favicon.png)
-
-# 17. Varundamine väljaspool serverit
+# 14. Varundamine väljaspool serverit
 Installitud plugin: UpdraftPlus Backup
 _UpdraftPlus Backup/Restore_'i abil saab enda lehte varundada endale sobivasse keskkonda. sidumiskonks.ee on varundatu google drive'i. Backupe lehest on võimalik teha kas manuaalselt või automaatselt mingi kindla aja tagant. 
 ![varundamine](http://www.tlu.ee/~kroots/randomfolder/varundus.png)
+
+# 15. Favicon
+![favicon](http://www.tlu.ee/~kroots/randomfolder/favicon.png)
+
 
 # 18. Installeerimis juhis
 sidumiskonks.ee veebilehe majutust teeb veebimajutus.ee. Veebileht kasutab veebimajutuse standart paketti mis sisaldab lehe majutamist ning ka worpressi tarkvara. Pakett sisaldab ka tasuta Let's Encrypt SSL turvasertifikaati. Httpsi jaoks tuleb tellida sertifikaat ja teha kodulehe suunamine valitud protokollile, kuid see käib kõik kahe klikiga. 
