@@ -46,4 +46,11 @@ https://sidumiskonks.ee/sitemap.xml
 # 15. Favicon
 ![favicon](http://www.tlu.ee/~kroots/randomfolder/favicon.png)
 
+# 18. Installeerimis juhis
+sidumiskonks.ee veebilehe majutust teeb veebimajutus.ee. Veebileht kasutab veebimajutuse standart paketti mis sisaldab lehe majutamist ning ka worpressi tarkvara. Pakett sisaldab ka tasuta Let's Encrypt SSL turvasertifikaati. Httpsi jaoks tuleb tellida sertifikaat ja teha kodulehe suunamine valitud protokollile, kuid see käib kõik kahe klikiga. 
+Wordpressi puhul on kasutatud enamus asjade jaoks pluginaid. Pluginate abil on lahenduse leidnud sellel lehel: ise loodud _post type_, reCAPTCHA lahendus,  lehe analüütika jälgimine, galerii, otsing, XML saidikaart. 
+
+Peale pluginate on Wordpressil ka mugav kasutus _widgetite_ näol. Sellega on sellel veebisaidil lahendatud _faviconi_ sisestamine ning RSS. 
+
+Error 404 jaoks on loodud pilt, ning lühikese html koodiga lisatud _theme'i_ error-404.php faili.  
 
