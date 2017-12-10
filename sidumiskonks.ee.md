@@ -39,4 +39,7 @@ https://sidumiskonks.ee/sitemap.xml
 # 13. Mobiilne 
 ![mobiilne vaade](http://www.tlu.ee/~kroots/randomfolder/mobiilne.jpg)
 
+# 15. Favicon
+![favicon](http://www.tlu.ee/~kroots/randomfolder/favicon.png)
+
 
