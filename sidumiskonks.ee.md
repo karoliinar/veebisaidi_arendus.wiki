@@ -48,9 +48,9 @@ https://sidumiskonks.ee/sitemap.xml
 
 # 18. Installeerimis juhis
 sidumiskonks.ee veebilehe majutust teeb veebimajutus.ee. Veebileht kasutab veebimajutuse standart paketti mis sisaldab lehe majutamist ning ka worpressi tarkvara. Pakett sisaldab ka tasuta Let's Encrypt SSL turvasertifikaati. Httpsi jaoks tuleb tellida sertifikaat ja teha kodulehe suunamine valitud protokollile, kuid see käib kõik kahe klikiga. 
-Wordpressi puhul on kasutatud enamus asjade jaoks pluginaid. Pluginate abil on lahenduse leidnud sellel lehel: ise loodud _post type_, reCAPTCHA lahendus,  lehe analüütika jälgimine, galerii, otsing, XML saidikaart. 
+Wordpressi puhul on kasutatud enamus asjade jaoks pluginaid. Pluginate abil on lahenduse leidnud sellel lehel: ise loodud _post type_, reCAPTCHA lahendus,  lehe analüütika jälgimine, galerii, otsing, XML saidikaart. Pluginate installeerimiseks ja kasutamiseks on enamasti igal korralikul pluginal olemas dokumentatsioon. 
 
-Peale pluginate on Wordpressil ka mugav kasutus _widgetite_ näol. Sellega on sellel veebisaidil lahendatud _faviconi_ sisestamine ning RSS. 
+Peale pluginate on Wordpressil ka mugav kasutus _widgetite_ näol. Sellega on sellel veebisaidil lahendatud lehe _favicon_ ning RSS. 
 
-Error 404 jaoks on loodud pilt, ning lühikese html koodiga lisatud _theme'i_ error-404.php faili.  
+Error 404 jaoks on loodud pilt ning lühikese html koodiga lisatud _theme'i_ error-404.php faili.  
 
